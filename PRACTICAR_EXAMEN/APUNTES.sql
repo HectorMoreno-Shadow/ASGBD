@@ -125,6 +125,34 @@ WHERE coste_reparacion = (
 	
 --9
 
+-- Consultas con JOIN
+
+--1
+
+SELECT a.nombre_art, f.nombre_fabri
+FROM articulos a
+JOIN fabricantes f ON f.id_fabri = a.id_fabri
+WHERE a.precio > 100.00
+
+--2
+
+SELECT f.nombre_fabri, a.nombre_art
+FROM fabricantes f
+LEFT JOIN articulos a ON a.id_fabri = f.id_fabri
+
+-- 3
+
+SELECT f.nombre_fabri, AVG(a.precio)
+FROM fabricantes f
+JOIN articulos a ON a.id_fabri = f.id_fabri
+GROUP BY f.id_fabri
+HAVING AVG(a.precio) > 150.00
+
+--4
+
+
+
+
 -- Creacion de usuarios
 
 --Creacion usuario gestor_tienda

@@ -126,7 +126,8 @@ SELECT AVG(precio) FROM articulos
 
 -- 5
 
-SELECT id_fabri, COUNT(*) FROM articulos
+SELECT id_fabri, COUNT(*) 
+FROM articulos
 GROUP BY id_fabri
 ;
 -- 6
