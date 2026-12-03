@@ -200,3 +200,5 @@ SELECT *
 FROM articulos
 WHERE precio <= 50
 WITH CHECK OPTION;
+
+-- WITH CHECK OPTION es para cuando se quiera insertar o acutalizar un dato, no viole las restricciones de la consulta. En este caso no se podria poner un dato con un precio mayor a 50.
