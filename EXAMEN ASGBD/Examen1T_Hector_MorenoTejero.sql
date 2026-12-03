@@ -2,7 +2,8 @@
 
 -- EJERCICIO 1
 
-CREATE DATABASE gestion_bancaria
+CREATE DATABASE gestion_bancaria;
+USE gestion_bancaria;
 
 CREATE TABLE cliente (
 	ID_CLIENTE INT PRIMARY KEY,
